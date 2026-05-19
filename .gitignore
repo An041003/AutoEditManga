@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Runtime data
+debug/
+output/
+
+# Project inputs are local assets and can be large/private.
+input/original_pages/*
+input/clean_pages/*
+input/dialogues/*
+input/models/*
+
+!input/original_pages/.gitkeep
+!input/clean_pages/.gitkeep
+!input/dialogues/.gitkeep
+!input/models/.gitkeep
+
+# Local-only documentation/work notes.
+Agent.md
+GUI.md
+HUONG_DAN_NGAN.md
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
